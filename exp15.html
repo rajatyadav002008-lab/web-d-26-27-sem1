@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase Navbar</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Times New Roman", serif;
+    }
+
+    /* Flexbox navbar */
+    .navbar {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      align-items: center;
+      background: #222;
+      color: #fff;
+      padding: 0.6rem 1rem;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a,
+    .nav-actions a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.85rem;
+    }
+
+    .nav-links a:hover,
+    .nav-actions a:hover {
+      color: #ffc107;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 1rem;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 0.5rem 1rem;
+    }
+
+    /* Tablet and below: wrap the menu below the logo row */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-wrap: wrap;
+      }
+
+      .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        margin-top: 0.5rem;
+      }
+    }
+
+    /* Mobile: stack menu items vertically */
+    @media (max-width: 480px) {
+      .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">ShopEase</div>
+
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="#">Cart 🛒</a>
+      <a href="#">Login</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <h3>Welcome to ShopEase!</h3>
+    <p>Your one-stop destination for all shopping needs.</p>
+  </div>
+
+</body>
+</html>
